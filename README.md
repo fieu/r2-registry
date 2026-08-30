@@ -1,7 +1,9 @@
+
+
 <h1 align="center">
   <br>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://i.imgur.com/FKEZkXk.png" width="720" height"480">
+    <source media="(prefers-color-scheme: dark)" srcset="https://i.imgur.com/FKEJkXk.png" width="720" height"480">
     <img alt="Text changing depending on mode.'" src="https://i.imgur.com/OTDvrDp.png" width="720" height"480">
     </picture>
   <br>
@@ -96,6 +98,7 @@ $ ./generate.sh
 Usage: ./generate.sh <image> <tag>
 	image (string)	 The name of the image to build
 	tag (string)	 The tag of the image to build
+Example: ./generate.sh myimage latest
 ```
 
 # ✏️ Contributing
